@@ -21,7 +21,7 @@
   "use strict";
   if (window.__hfNotifierLoaded) return;
   window.__hfNotifierLoaded = true;
-  const VERSION = "1.6.0";
+  const VERSION = "1.6.1";
   const POLL_MS = 2000; // fallback sweep only — real-time detection is the MutationObserver below
 
   /* ============================ settings ============================ */
