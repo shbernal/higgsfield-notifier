@@ -20,9 +20,9 @@
     "publish:amo": "node scripts/publish-amo.mjs"
   },
   "devDependencies": {
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "web-ext": "^10.8.0"
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "web-ext": "^10.9.0"
   },
   "engines": {
     "node": ">=24"
